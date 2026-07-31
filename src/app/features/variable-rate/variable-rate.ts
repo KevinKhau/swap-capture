@@ -9,7 +9,6 @@ import { DecimalPipe } from "@angular/common";
   styleUrl: './variable-rate.css',
 })
 export class VariableRate {
-
   variableRate: number = 0.0;
   rateStore = inject(RateStore);
 }

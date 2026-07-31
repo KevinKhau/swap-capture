@@ -1,0 +1,22 @@
+form {
+  display: grid;
+  margin: 2rem auto;
+  padding: 1.5rem;
+}
+
+label {
+  display: grid;
+  gap: 0.3rem;
+}
+
+input, select, button {
+  padding: 0.6rem;
+}
+
+button {
+  margin-top: 1rem;
+}
+
+p.error {
+  color: red;
+}
