@@ -29,3 +29,4 @@ Mettre des valeurs par défaut dans le formulaire
 - CSS minimaliste
 - Responsivité ignorée
 - Utilisation IA pour afficher le tableau dessous plutôt qu'à droite
+- Pas d'utilisation de BigDecimal malgré les imprécisions de floats
