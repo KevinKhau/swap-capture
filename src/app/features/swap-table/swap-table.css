@@ -1,0 +1,12 @@
+tr.gain {
+    background-color: #d4edda;
+}
+
+tr.loss {
+    background-color: #f8d7da;
+}
+
+td {
+    padding: 0.5rem;
+    text-align: center;
+}

@@ -14,7 +14,7 @@ export const SwapStore = signalStore(
 
     withMethods((store) => ({
         addSwap(swap: Swap) {
-            patchState(store, { swaps: [...store.swaps(), swap] });
+            patchState(store, { swaps: [...store.swaps(), swap].slice(-5) });
         }
     }))
 );

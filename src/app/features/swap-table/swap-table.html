@@ -1,1 +1,27 @@
-<p>Historique des 5 dernières demandes de création de swap</p>
+<h2>Historique des 5 dernières demandes de création de swap</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Montant</th>
+            <th>Devise</th>
+            <th>Duration (années)</th>
+            <th>Taux fixe (%)</th>
+            <th>Taux variable</th>
+            <th>Gain / Perte</th>
+        </tr>
+    </thead>
+    <tbody>
+        @for (swap of swapStore.swaps(); track swap) {
+            <tr [class.gain]="getNpv(swap) > 0" [class.loss]="getNpv(swap) < 0">
+                <td>{{ swap.id }}</td>
+                <td>{{ swap.notional | number:'1.2-2' }}</td>
+                <td>{{ swap.currency }}</td>
+                <td>{{ getDuration(swap) | number:'1.0-0' }}</td>
+                <td>{{ swap.fixedRate | number:'1.2-2' }}</td>
+                <td>{{ swap.floatingRate | number:'1.2-3' }}</td>
+                <td>{{ getNpv(swap) | number:'1.2-2' }}</td>
+            </tr>
+        }
+    </tbody>
